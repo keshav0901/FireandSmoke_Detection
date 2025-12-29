@@ -1,0 +1,11 @@
+# YOLO / ML weights
+*.pt
+*.weights
+*.onnx
+
+# Training outputs
+runs/
+trained_weights/
+
+# Cache
+__pycache__/
